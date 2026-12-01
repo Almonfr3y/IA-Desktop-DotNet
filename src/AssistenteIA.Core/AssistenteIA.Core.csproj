@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>AssistenteIA.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Abstração única (IChatClient) para qualquer provedor de IA -->
+    <PackageReference Include="Microsoft.Extensions.AI" Version="10.11.1" />
+    <!-- Provedor na nuvem: OpenAI ou qualquer API compatível (Azure, LM Studio, Groq...) -->
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.1" />
+    <!-- Provedor local: Ollama rodando na própria máquina -->
+    <PackageReference Include="OllamaSharp" Version="5.5.2" />
+  </ItemGroup>
+
+</Project>
