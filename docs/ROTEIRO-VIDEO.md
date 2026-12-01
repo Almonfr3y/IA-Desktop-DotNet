@@ -21,7 +21,6 @@ As linhas com 🎬 são **ações na tela**. Tempos entre colchetes são aproxim
 
 ## Antes de gravar
 
-- [ ] Colocar o link do repositório no slide 17 (no lugar de `[link do repositório]`).
 - [ ] Ollama instalado e modelo já baixado: `ollama pull llama3.2`. Abrir o app uma vez e fazer uma pergunta para "aquecer" o modelo (a primeira resposta é lenta).
 - [ ] **Testar a demonstração inteira uma vez**, principalmente o *prompt injection* do Resumo. Modelos pequenos às vezes obedecem ao texto malicioso; se acontecer, pule essa parte ou use o Plano B.
 - [ ] Visual Studio com fonte grande (Ctrl + roda do mouse, uns 150%) e tema legível em vídeo.
@@ -261,4 +260,4 @@ Se possível, ainda mostre a troca para Ollama com uma única pergunta, mesmo qu
 
 - [ ] Slides (exportar o deck para PDF ou PPTX)
 - [ ] Vídeo com o nome completo na tela
-- [ ] Código: o .zip da pasta `IA-Desktop-DotNet` **sem** `bin/` e `obj/`, ou o link do repositório
+- [ ] Código: link do repositório (https://github.com/Almonfr3y/IA-Desktop-DotNet) ou o .zip da pasta `IA-Desktop-DotNet` **sem** `bin/` e `obj/`
