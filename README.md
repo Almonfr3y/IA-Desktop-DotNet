@@ -1,5 +1,7 @@
 # Integração de Inteligência Artificial em aplicações desktop .NET
 
+[![CI](https://github.com/Almonfr3y/IA-Desktop-DotNet/actions/workflows/ci.yml/badge.svg)](https://github.com/Almonfr3y/IA-Desktop-DotNet/actions/workflows/ci.yml)
+
 Estudo dirigido de **Desenvolvimento de Sistemas Avançados** (Engenharia de Software, UVV).
 
 App WPF (.NET 10) de atendimento da loja fictícia **PC Peças**. Ele mostra as quatro formas mais comuns
